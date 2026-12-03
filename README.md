@@ -1,6 +1,14 @@
-# TangoXray RX speech models
+# TangoXray RX downloads
 
-Speech-recognition models downloaded on demand by the TangoXray RX app (Live Transcript).
+Public downloads for TangoXray RX, the AI noise-reduction receiver app for ham radio SSB.
+
+- **App releases** (installers for macOS, Windows, Linux, plus `latest.json` for the in-app
+  updater): see [Releases](../../releases). The newest app release is always "Latest";
+  the in-app updater reads `releases/latest/download/latest.json`.
+- **Speech models** for Live Transcript are published as pre-releases (`v2b`, ...), downloaded
+  on demand by the app and checked against the SHA-256 below.
+
+The app's source code is not in this repository.
 
 ## ggml-small-ham-v2b-q5_1.bin
 
